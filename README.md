@@ -23,7 +23,9 @@ employment and financial opportunities in emerging markets.
 - Stellar Expert Link: https://stellar.expert/explorer/testnet/tx/fe7db69e77add1aed35bdbfac813027ebe138ab68660211b9d8ffc895135581b
 - Network: Testnet
 
-![Contract Deployment Screenshot](screenshot.png)
+| Contract deployment |
+| :---: |
+| ![Contract Deployment Screenshot](screenshot.png) |
 
 ## Future Scope
 - XLM reward transfers upon successful verification
